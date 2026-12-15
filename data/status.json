@@ -1,35 +1,32 @@
 {
- "updated": "2026-12-14T09:30:22.000Z",
+ "updated": "2026-12-15T15:24:52.000Z",
  "paused": false,
  "channels": {
   "instagram": {
    "scheduled": 10,
-   "remaining": 6,
-   "last_due": "2026-12-24T06:00:00.000Z",
+   "remaining": 5,
+   "last_due": "2026-12-25T12:00:00.000Z",
    "added": [
-    "r052 12/23 15:00 ことばが違う新人スタッフも、打刻は6言語で - キンタイ救急隊（試し）",
-    "r053 12/24 15:00 月末の集計、実験してみた - キンタイ救急隊（伸びる時間）"
+    "r054 12/25 21:00 ポスターを、1枚貼る音。 - キンタイ救急隊（試し）"
    ]
   },
   "tiktok": {
    "scheduled": 10,
-   "remaining": 6,
-   "last_due": "2026-12-24T14:00:00.000Z",
+   "remaining": 5,
+   "last_due": "2026-12-25T12:00:00.000Z",
    "added": [
-    "r052 12/23 21:00 ことばが違う新人スタッフも、打刻は6言語で - キンタイ救急隊（伸びる時間）",
-    "r053 12/24 23:00 月末の集計、実験してみた - キンタイ救急隊（試し）"
+    "r054 12/25 21:00 ポスターを、1枚貼る音。 - キンタイ救急隊（伸びる時間）"
    ]
   },
   "youtube": {
    "scheduled": 10,
-   "remaining": 6,
-   "last_due": "2026-12-23T14:00:00.000Z",
+   "remaining": 4,
+   "last_due": "2026-12-25T06:00:00.000Z",
    "added": [
-    "r053 12/23 23:00 月末の集計、実験してみた - キンタイ救急隊（伸びる時間）"
+    "r054 12/24 23:00 ポスターを、1枚貼る音。 - キンタイ救急隊（伸びる時間）",
+    "r055 12/25 15:00 月末の前に、打刻もれ。店長はどこで気づける？クイズ - キンタイ救急隊（試し）"
    ]
   }
  },
- "alerts": [
-  "instagram：r043（外国人スタッフに説明が…→ 6言語です（ラジオのお便り） - キンタイ救急隊）の投稿に失敗しました：This post failed due to a recent Meta outage affecting Facebook, Instagram, and Threads. The outage has since been resolved. Please retry your post."
- ]
+ "alerts": []
 }
