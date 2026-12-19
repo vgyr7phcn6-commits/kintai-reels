@@ -1,31 +1,33 @@
 {
- "updated": "2026-12-18T00:32:47.000Z",
+ "updated": "2026-12-19T00:28:44.000Z",
  "paused": false,
  "channels": {
   "instagram": {
    "scheduled": 10,
-   "remaining": 6,
-   "last_due": "2026-12-27T06:00:00.000Z",
+   "remaining": 8,
+   "last_due": "2026-12-28T06:00:00.000Z",
    "added": [
-    "r056 12/27 15:00 数字で見る キンタイ救急隊（1枚・6言語・30人）（伸びる時間）"
+    "r057 12/28 15:00 月末のグループチャット、返事は全部ズレてる - キンタイ救急隊（伸びる時間）"
    ]
   },
   "tiktok": {
    "scheduled": 10,
-   "remaining": 6,
-   "last_due": "2026-12-27T12:00:00.000Z",
+   "remaining": 8,
+   "last_due": "2026-12-28T09:00:00.000Z",
    "added": [
-    "r056 12/27 21:00 数字で見る キンタイ救急隊（1枚・6言語・30人）（伸びる時間）"
+    "r057 12/28 18:00 月末のグループチャット、返事は全部ズレてる - キンタイ救急隊（試し）"
    ]
   },
   "youtube": {
    "scheduled": 10,
-   "remaining": 5,
-   "last_due": "2026-12-27T12:00:00.000Z",
+   "remaining": 7,
+   "last_due": "2026-12-28T14:00:00.000Z",
    "added": [
-    "r057 12/27 21:00 月末のグループチャット、返事は全部ズレてる - キンタイ救急隊（試し）"
+    "r058 12/28 23:00 くまの店長さんの、シフト表 - キンタイ救急隊（試し）"
    ]
   }
  },
- "alerts": []
+ "alerts": [
+  "youtube：r048（なかまが 30にん に なった！りょうきんは…？ - キンタイ救急隊）の投稿に失敗しました：The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+ ]
 }
