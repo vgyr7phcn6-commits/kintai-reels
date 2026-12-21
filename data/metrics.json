@@ -10585,6 +10585,20 @@
     "totalTimeWatched": 2.32,
     "averageTimeWatched": 1.26
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 705.3,
+   "m": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 3.41,
+    "views": 88,
+    "shares": 0,
+    "reach": 87,
+    "totalTimeWatched": 2.42,
+    "averageTimeWatched": 1.28
+   }
   }
  ],
  "6af3c1710b5acab586277427": [
@@ -10837,6 +10851,20 @@
     "shares": 0,
     "reach": 98,
     "totalTimeWatched": 2.33,
+    "averageTimeWatched": 1.17
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 678.3,
+   "m": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 2.97,
+    "views": 101,
+    "shares": 0,
+    "reach": 100,
+    "totalTimeWatched": 2.38,
     "averageTimeWatched": 1.17
    }
   }
@@ -11294,6 +11322,20 @@
     "totalTimeWatched": 6.02,
     "averageTimeWatched": 2.36
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 543.3,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.95,
+    "views": 105,
+    "shares": 0,
+    "reach": 105,
+    "totalTimeWatched": 6.02,
+    "averageTimeWatched": 2.36
+   }
   }
  ],
  "6b08fb48e94385a8fd6dfb00": [
@@ -11370,6 +11412,16 @@
   {
    "at": "2026-12-13",
    "age_h": 355.3,
+   "m": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 22.22,
+    "views": 9
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 516.3,
    "m": {
     "reactions": 2,
     "comments": 0,
@@ -11498,6 +11550,21 @@
     "averageTimeWatched": 2.64,
     "reach": 102
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 512.4,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.98,
+    "views": 112,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 4.44,
+    "averageTimeWatched": 2.64,
+    "reach": 102
+   }
   }
  ],
  "6b08fb42e94385a8fd6df980": [
@@ -11602,6 +11669,20 @@
   {
    "at": "2026-12-13",
    "age_h": 329.6,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.27,
+    "views": 79,
+    "shares": 0,
+    "reach": 79,
+    "totalTimeWatched": 2.52,
+    "averageTimeWatched": 1.35
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 507.3,
    "m": {
     "reactions": 1,
     "comments": 0,
@@ -11911,6 +11992,20 @@
     "comments": 0,
     "engagementRate": 1.25,
     "views": 80,
+    "shares": 0,
+    "reach": 80,
+    "totalTimeWatched": 2.32,
+    "averageTimeWatched": 1.11
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 495.3,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.23,
+    "views": 81,
     "shares": 0,
     "reach": 80,
     "totalTimeWatched": 2.32,
@@ -13702,6 +13797,16 @@
     "engagementRate": 1.49,
     "views": 134
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 348.3,
+   "m": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 1.48,
+    "views": 135
+   }
   }
  ],
  "6b08fb411fd46e62e70c6f07": [
@@ -13813,6 +13918,21 @@
   {
    "at": "2026-12-14",
    "age_h": 170.3,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 7.41,
+    "views": 30,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 1.2,
+    "averageTimeWatched": 2.67,
+    "reach": 27
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 336.4,
    "m": {
     "reactions": 1,
     "comments": 0,
@@ -13938,6 +14058,20 @@
     "totalTimeWatched": 1.83,
     "averageTimeWatched": 1.21
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 351.3,
+   "m": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 69,
+    "shares": 0,
+    "reach": 69,
+    "totalTimeWatched": 1.38,
+    "averageTimeWatched": 0.91
+   }
   }
  ],
  "6b08fb4ce94385a8fd6dfbfa": [
@@ -14019,6 +14153,16 @@
     "comments": 0,
     "engagementRate": 0.27,
     "views": 1119
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 324.3,
+   "m": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 0.27,
+    "views": 1120
    }
   }
  ],
@@ -14116,6 +14260,21 @@
   {
    "at": "2026-12-14",
    "age_h": 148.3,
+   "m": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 1.51,
+    "views": 229,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 26.19,
+    "averageTimeWatched": 7.94,
+    "reach": 199
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 314.3,
    "m": {
     "reactions": 2,
     "comments": 0,
@@ -14426,6 +14585,16 @@
     "comments": 0,
     "engagementRate": 2.31,
     "views": 130
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 300.3,
+   "m": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 2.29,
+    "views": 131
    }
   }
  ],
@@ -15760,6 +15929,16 @@
     "engagementRate": 12.5,
     "views": 8
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 178.3,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 12.5,
+    "views": 8
+   }
   }
  ],
  "6b11d827f5181b764b4e8510": [
@@ -15852,6 +16031,21 @@
     "averageTimeWatched": 3.08,
     "reach": 120
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 170.3,
+   "m": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 2.48,
+    "views": 134,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 6.23,
+    "averageTimeWatched": 3.17,
+    "reach": 121
+   }
   }
  ],
  "6b11d8283cf01cc43cb622fd": [
@@ -15938,6 +16132,20 @@
     "totalTimeWatched": 1.68,
     "averageTimeWatched": 1.57
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 171.2,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.72,
+    "views": 58,
+    "shares": 0,
+    "reach": 58,
+    "totalTimeWatched": 1.68,
+    "averageTimeWatched": 1.57
+   }
   }
  ],
  "6b11d829f5181b764b4e859f": [
@@ -15994,6 +16202,16 @@
   {
    "at": "2026-12-20",
    "age_h": 127.0,
+   "m": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 0.74,
+    "views": 271
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 154.3,
    "m": {
     "reactions": 2,
     "comments": 0,
@@ -16077,6 +16295,21 @@
     "averageTimeWatched": 3.65,
     "reach": 106
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 128.4,
+   "m": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 111,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 6.39,
+    "averageTimeWatched": 3.65,
+    "reach": 106
+   }
   }
  ],
  "6b129853a70c372f940bd336": [
@@ -16149,6 +16382,20 @@
     "totalTimeWatched": 1.87,
     "averageTimeWatched": 1.68
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 156.3,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.61,
+    "views": 62,
+    "shares": 0,
+    "reach": 61,
+    "totalTimeWatched": 1.87,
+    "averageTimeWatched": 1.68
+   }
   }
  ],
  "6b14c63d1c202fc1dc45f0e4": [
@@ -16201,6 +16448,16 @@
     "engagementRate": 20,
     "views": 5
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 106.3,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 14.29,
+    "views": 7
+   }
   }
  ],
  "6b137ccceaa13026b6326bdc": [
@@ -16247,6 +16504,16 @@
   {
    "at": "2026-12-20",
    "age_h": 103.0,
+   "m": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 0.19,
+    "views": 1055
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 130.3,
    "m": {
     "reactions": 2,
     "comments": 0,
@@ -16325,6 +16592,20 @@
     "totalTimeWatched": 5.38,
     "averageTimeWatched": 3.02
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 123.1,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.28,
+    "views": 78,
+    "shares": 0,
+    "reach": 77,
+    "totalTimeWatched": 5.38,
+    "averageTimeWatched": 3.02
+   }
   }
  ],
  "6b161aa81a952c2c38403c9f": [
@@ -16376,6 +16657,21 @@
   {
    "at": "2026-12-20",
    "age_h": 83.4,
+   "m": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 61,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 1.74,
+    "averageTimeWatched": 1.8,
+    "reach": 61
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 107.4,
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -16445,6 +16741,20 @@
     "totalTimeWatched": 1.83,
     "averageTimeWatched": 1.23
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 111.3,
+   "m": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 73,
+    "shares": 0,
+    "reach": 73,
+    "totalTimeWatched": 1.83,
+    "averageTimeWatched": 1.23
+   }
   }
  ],
  "6b161aaa33eb5c4cdc63e021": [
@@ -16487,6 +16797,16 @@
     "engagementRate": 0.85,
     "views": 117
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 82.2,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.85,
+    "views": 118
+   }
   }
  ],
  "6b17ac81e9a01f6c1cac409d": [
@@ -16523,6 +16843,21 @@
   {
    "at": "2026-12-20",
    "age_h": 56.4,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.9,
+    "views": 118,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 6.57,
+    "averageTimeWatched": 3.62,
+    "reach": 111
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 80.4,
    "m": {
     "reactions": 1,
     "comments": 0,
@@ -16578,6 +16913,20 @@
     "totalTimeWatched": 2.15,
     "averageTimeWatched": 1.31
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 75.2,
+   "m": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 80,
+    "shares": 0,
+    "reach": 78,
+    "totalTimeWatched": 2.15,
+    "averageTimeWatched": 1.31
+   }
   }
  ],
  "6b17ac83a28b87b0a423f609": [
@@ -16610,6 +16959,16 @@
     "engagementRate": 0.85,
     "views": 118
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 58.2,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.84,
+    "views": 119
+   }
   }
  ],
  "6b18ea3c94ff62185645a39f": [
@@ -16631,6 +16990,21 @@
   {
    "at": "2026-12-20",
    "age_h": 32.4,
+   "m": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 107,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 4.55,
+    "averageTimeWatched": 2.73,
+    "reach": 100
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 56.4,
    "m": {
     "reactions": 0,
     "comments": 0,
@@ -16672,6 +17046,20 @@
     "totalTimeWatched": 2.93,
     "averageTimeWatched": 1.82
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 51.2,
+   "m": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 2.27,
+    "views": 88,
+    "shares": 0,
+    "reach": 83,
+    "totalTimeWatched": 3,
+    "averageTimeWatched": 1.84
+   }
   }
  ],
  "6b18ea3d03621d507170a4ca": [
@@ -16689,6 +17077,21 @@
     "averageTimeWatched": 3.61,
     "reach": 102
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 26.3,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.94,
+    "views": 111,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 6.11,
+    "averageTimeWatched": 3.6,
+    "reach": 103
+   }
   }
  ],
  "6b18ea3eee4647a4ea60bb1c": [
@@ -16705,11 +17108,80 @@
     "totalTimeWatched": 2.08,
     "averageTimeWatched": 1.38
    }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 27.2,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.16,
+    "views": 86,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 2.18,
+    "averageTimeWatched": 1.35
+   }
   }
  ],
  "6b1a71ef65cd15da03553410": [
   {
    "at": "2026-12-20",
+   "age_h": 0.0,
+   "m": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   }
+  },
+  {
+   "at": "2026-12-21",
+   "age_h": 18.3,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 0.87,
+    "views": 115
+   }
+  }
+ ],
+ "6b1a71ed1c984e8abe18d442": [
+  {
+   "at": "2026-12-21",
+   "age_h": 0.3,
+   "m": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0,
+    "reach": 0
+   }
+  }
+ ],
+ "6b1a71eeededef7c06f06470": [
+  {
+   "at": "2026-12-21",
+   "age_h": 12.3,
+   "m": {
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 1.28,
+    "views": 78,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 1.6,
+    "averageTimeWatched": 1.08
+   }
+  }
+ ],
+ "6b1bd66ee028284d39959c5a": [
+  {
+   "at": "2026-12-21",
    "age_h": 0.0,
    "m": {
     "reactions": 0,
