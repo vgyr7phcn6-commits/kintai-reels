@@ -1493,7 +1493,7 @@
   "status": "sent",
   "created": "2026-12-07T02:32:06.000Z",
   "sentAt": "2026-12-17T12:09:47.576Z",
-  "link": "https://tiktok.com/@kintai_kyukyutai/video/7720243307435003137"
+  "link": "https://www.tiktok.com/@kintai_kyukyutai/video/7720243307435003137?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
  },
  "6b161aaa33eb5c4cdc63e021": {
   "item": "r046",
@@ -1526,7 +1526,7 @@
   "status": "sent",
   "created": "2026-12-08T07:06:40.000Z",
   "sentAt": "2026-12-18T12:09:29.337Z",
-  "link": "https://tiktok.com/@kintai_kyukyutai/video/7720614559802723590"
+  "link": "https://www.tiktok.com/@kintai_kyukyutai/video/7720614559802723590?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
  },
  "6b17ac83a28b87b0a423f609": {
   "item": "r047",
@@ -1570,7 +1570,7 @@
   "status": "sent",
   "created": "2026-12-09T05:42:17.000Z",
   "sentAt": "2026-12-19T12:08:29.883Z",
-  "link": "https://tiktok.com/@kintai_kyukyutai/video/7720985088002985236"
+  "link": "https://www.tiktok.com/@kintai_kyukyutai/video/7720985088002985236?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
  },
  "6b18ea3e9deff8d778efed5f": {
   "item": "r048",
@@ -1603,7 +1603,7 @@
   "status": "sent",
   "created": "2026-12-10T09:33:30.000Z",
   "sentAt": "2026-12-20T03:03:25.464Z",
-  "link": "https://tiktok.com/@kintai_kyukyutai/video/7721216301733006593"
+  "link": "https://www.tiktok.com/@kintai_kyukyutai/video/7721216301733006593?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
  },
  "6b1a71ef65cd15da03553410": {
   "item": "r049",
@@ -1622,10 +1622,10 @@
   "slot": "15:00",
   "why": "伸びる時間",
   "dueAt": "2026-12-21T06:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "created": "2026-12-11T10:54:35.000Z",
-  "sentAt": null,
-  "link": null
+  "sentAt": "2026-12-21T06:04:22.855Z",
+  "link": "https://www.instagram.com/reel/DhMyg-MtpLX/"
  },
  "6b1bd66dbaead1aa1bfd4971": {
   "item": "r050",
@@ -1633,10 +1633,10 @@
   "slot": "21:00",
   "why": "伸びる時間",
   "dueAt": "2026-12-21T12:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "created": "2026-12-11T10:54:35.000Z",
-  "sentAt": null,
-  "link": null
+  "sentAt": "2026-12-21T12:09:17.958Z",
+  "link": "https://tiktok.com/@kintai_kyukyutai/video/7721727811932769544"
  },
  "6b1bd66ee028284d39959c5a": {
   "item": "r050",
@@ -1677,7 +1677,7 @@
   "slot": "21:00",
   "why": "試し",
   "dueAt": "2026-12-21T12:00:00.000Z",
-  "status": "scheduled",
+  "status": "error",
   "created": "2026-12-12T11:02:33.000Z",
   "sentAt": null,
   "link": null
@@ -1931,7 +1931,9 @@
   "why": "伸びる時間",
   "dueAt": "2026-12-30T06:00:00.000Z",
   "status": "scheduled",
-  "created": "2026-12-21T00:23:05.000Z"
+  "created": "2026-12-21T00:23:05.000Z",
+  "sentAt": null,
+  "link": null
  },
  "6b28716d0a2e7b2b42a9b48c": {
   "item": "r059",
@@ -1940,7 +1942,9 @@
   "why": "試し",
   "dueAt": "2026-12-30T14:00:00.000Z",
   "status": "scheduled",
-  "created": "2026-12-21T00:23:05.000Z"
+  "created": "2026-12-21T00:23:05.000Z",
+  "sentAt": null,
+  "link": null
  },
  "6b28716ef2c012c1b7906e63": {
   "item": "r060",
@@ -1949,6 +1953,35 @@
   "why": "伸びる時間",
   "dueAt": "2026-12-30T06:00:00.000Z",
   "status": "scheduled",
-  "created": "2026-12-21T00:23:05.000Z"
+  "created": "2026-12-21T00:23:05.000Z",
+  "sentAt": null,
+  "link": null
+ },
+ "6b29e3188ce2727aa115c175": {
+  "item": "r060",
+  "channel": "instagram",
+  "slot": "15:00",
+  "why": "伸びる時間",
+  "dueAt": "2026-12-31T06:00:00.000Z",
+  "status": "scheduled",
+  "created": "2026-12-22T02:40:22.000Z"
+ },
+ "6b29e31957f52dcb11f2883d": {
+  "item": "r060",
+  "channel": "tiktok",
+  "slot": "09:00",
+  "why": "伸びる時間",
+  "dueAt": "2026-12-31T00:00:00.000Z",
+  "status": "scheduled",
+  "created": "2026-12-22T02:40:22.000Z"
+ },
+ "6b29e31ab3fbd43a63a9bc79": {
+  "item": "r061",
+  "channel": "youtube",
+  "slot": "15:00",
+  "why": "試し",
+  "dueAt": "2026-12-31T06:00:00.000Z",
+  "status": "scheduled",
+  "created": "2026-12-22T02:40:22.000Z"
  }
 }
