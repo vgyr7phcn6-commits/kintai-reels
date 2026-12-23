@@ -1,33 +1,31 @@
 {
- "updated": "2026-12-22T02:40:22.000Z",
+ "updated": "2026-12-23T01:23:29.000Z",
  "paused": false,
  "channels": {
   "instagram": {
    "scheduled": 10,
-   "remaining": 8,
-   "last_due": "2026-12-31T06:00:00.000Z",
+   "remaining": 7,
+   "last_due": "2027-01-01T06:00:00.000Z",
    "added": [
-    "r060 12/31 15:00 有給って、あと何日？グループチャットの返事がズレすぎ - キンタイ救急隊（伸びる時間）"
+    "r061 01/01 15:00 最新のシフト表、どれ？（平成のパソコン） - キンタイ救急隊（伸びる時間）"
    ]
   },
   "tiktok": {
    "scheduled": 10,
-   "remaining": 8,
-   "last_due": "2026-12-31T00:00:00.000Z",
+   "remaining": 7,
+   "last_due": "2027-01-01T03:00:00.000Z",
    "added": [
-    "r060 12/31 09:00 有給って、あと何日？グループチャットの返事がズレすぎ - キンタイ救急隊（伸びる時間）"
+    "r061 01/01 12:00 最新のシフト表、どれ？（平成のパソコン） - キンタイ救急隊（試し）"
    ]
   },
   "youtube": {
    "scheduled": 10,
-   "remaining": 7,
-   "last_due": "2026-12-31T06:00:00.000Z",
+   "remaining": 6,
+   "last_due": "2027-01-01T06:00:00.000Z",
    "added": [
-    "r061 12/31 15:00 最新のシフト表、どれ？（平成のパソコン） - キンタイ救急隊（試し）"
+    "r062 01/01 15:00 店長の机の、4つの音。（ASMR） - キンタイ救急隊（伸びる時間）"
    ]
   }
  },
- "alerts": [
-  "youtube：r051（シフト表が、埋まる音。 - キンタイ救急隊）の投稿に失敗しました：This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel."
- ]
+ "alerts": []
 }
