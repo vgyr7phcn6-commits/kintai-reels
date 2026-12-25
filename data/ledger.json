@@ -1710,10 +1710,10 @@
   "slot": "15:00",
   "why": "伸びる時間",
   "dueAt": "2026-12-24T06:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "created": "2026-12-14T09:30:22.000Z",
-  "sentAt": null,
-  "link": null
+  "sentAt": "2026-12-24T06:05:43.178Z",
+  "link": "https://www.instagram.com/reel/DhUhJX6M2z2/"
  },
  "6b1fb73202938d1f48d1f6e7": {
   "item": "r052",
@@ -1732,10 +1732,10 @@
   "slot": "23:00",
   "why": "試し",
   "dueAt": "2026-12-24T14:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "created": "2026-12-14T09:30:22.000Z",
-  "sentAt": null,
-  "link": null
+  "sentAt": "2026-12-24T14:08:50.947Z",
+  "link": "https://tiktok.com/@kintai_kyukyutai/video/7722871743949458694"
  },
  "6b1fb734f53760bc32a138e1": {
   "item": "r053",
@@ -1776,10 +1776,10 @@
   "slot": "23:00",
   "why": "伸びる時間",
   "dueAt": "2026-12-24T14:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "created": "2026-12-15T15:24:52.000Z",
-  "sentAt": null,
-  "link": null
+  "sentAt": "2026-12-24T14:06:32.369Z",
+  "link": "https://www.youtube.com/shorts/33CKCi_ingc"
  },
  "6b215bc7a5adad9cf7262a24": {
   "item": "r055",
@@ -2030,7 +2030,9 @@
   "why": "試し",
   "dueAt": "2027-01-02T00:00:00.000Z",
   "status": "scheduled",
-  "created": "2026-12-24T01:28:08.000Z"
+  "created": "2026-12-24T01:28:08.000Z",
+  "sentAt": null,
+  "link": null
  },
  "6b2c752bf4651c6202c8a8c3": {
   "item": "r062",
@@ -2039,7 +2041,9 @@
   "why": "伸びる時間",
   "dueAt": "2027-01-02T00:00:00.000Z",
   "status": "scheduled",
-  "created": "2026-12-24T01:28:08.000Z"
+  "created": "2026-12-24T01:28:08.000Z",
+  "sentAt": null,
+  "link": null
  },
  "6b2c752dcf4001168b473b9d": {
   "item": "r063",
@@ -2048,6 +2052,35 @@
   "why": "試し",
   "dueAt": "2027-01-02T12:00:00.000Z",
   "status": "scheduled",
-  "created": "2026-12-24T01:28:08.000Z"
+  "created": "2026-12-24T01:28:08.000Z",
+  "sentAt": null,
+  "link": null
+ },
+ "6b2dc47d1444d0e1aa193ce4": {
+  "item": "r063",
+  "channel": "instagram",
+  "slot": "15:00",
+  "why": "伸びる時間",
+  "dueAt": "2027-01-03T06:00:00.000Z",
+  "status": "scheduled",
+  "created": "2026-12-25T01:18:50.000Z"
+ },
+ "6b2dc47e3b7750b7ea5c5883": {
+  "item": "r063",
+  "channel": "tiktok",
+  "slot": "09:00",
+  "why": "伸びる時間",
+  "dueAt": "2027-01-03T00:00:00.000Z",
+  "status": "scheduled",
+  "created": "2026-12-25T01:18:50.000Z"
+ },
+ "6b2dc47f9150bd720a0e31b1": {
+  "item": "r064",
+  "channel": "youtube",
+  "slot": "15:00",
+  "why": "伸びる時間",
+  "dueAt": "2027-01-03T06:00:00.000Z",
+  "status": "scheduled",
+  "created": "2026-12-25T01:18:50.000Z"
  }
 }
