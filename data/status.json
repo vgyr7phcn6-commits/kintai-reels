@@ -1,23 +1,20 @@
 {
- "updated": "2026-12-29T03:41:49.000Z",
+ "updated": "2026-12-30T01:52:08.000Z",
  "paused": false,
  "channels": {
   "instagram": {
    "scheduled": 10,
-   "remaining": 10,
-   "last_due": "2027-01-07T06:00:00.000Z",
+   "remaining": 9,
+   "last_due": "2027-01-08T06:00:00.000Z",
    "added": [
-    "r067 01/07 15:00 6つの言葉で、ピッ。（ASMR） - キンタイ救急隊（伸びる時間）"
+    "r068 01/08 15:00 この春、店長は知る。有給の残り、ひと目で。（映画の予告編） - キンタイ救急隊（伸びる時間）"
    ]
   },
   "tiktok": {
    "scheduled": 10,
    "remaining": 9,
    "last_due": "2027-01-08T06:00:00.000Z",
-   "added": [
-    "r067 01/07 12:00 6つの言葉で、ピッ。（ASMR） - キンタイ救急隊（試し）",
-    "r068 01/08 15:00 この春、店長は知る。有給の残り、ひと目で。（映画の予告編） - キンタイ救急隊（試し）"
-   ]
+   "added": []
   },
   "youtube": {
    "scheduled": 8,
@@ -27,7 +24,6 @@
   }
  },
  "alerts": [
-  "youtube：r059（月の料金を、数える音。 - キンタイ救急隊）の投稿に失敗しました：This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
-  "youtube：r068 を予約できませんでした：You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
+  "youtube：r068 を予約できませんでした：Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
  ]
 }
