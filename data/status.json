@@ -1,29 +1,33 @@
 {
- "updated": "2026-12-30T01:52:08.000Z",
+ "updated": "2026-12-31T01:42:29.000Z",
  "paused": false,
  "channels": {
   "instagram": {
    "scheduled": 10,
-   "remaining": 9,
-   "last_due": "2027-01-08T06:00:00.000Z",
+   "remaining": 8,
+   "last_due": "2027-01-09T06:00:00.000Z",
    "added": [
-    "r068 01/08 15:00 この春、店長は知る。有給の残り、ひと目で。（映画の予告編） - キンタイ救急隊（伸びる時間）"
+    "r069 01/09 15:00 月いくらだと思う？バイトの返事は全部ズレてる - キンタイ救急隊（伸びる時間）"
    ]
   },
   "tiktok": {
    "scheduled": 10,
-   "remaining": 9,
-   "last_due": "2027-01-08T06:00:00.000Z",
-   "added": []
+   "remaining": 7,
+   "last_due": "2027-01-10T12:00:00.000Z",
+   "added": [
+    "r069 01/09 09:00 月いくらだと思う？バイトの返事は全部ズレてる - キンタイ救急隊（伸びる時間）",
+    "r070 01/10 21:00 シフト希望の、紙を集める音。（ASMR） - キンタイ救急隊（試し）"
+   ]
   },
   "youtube": {
-   "scheduled": 8,
+   "scheduled": 7,
    "remaining": 10,
    "last_due": "2027-01-06T06:00:00.000Z",
    "added": []
   }
  },
  "alerts": [
+  "youtube：r060（有給って、あと何日？グループチャットの返事がズレすぎ - キンタイ救急隊）の投稿に失敗しました：This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
   "youtube：r068 を予約できませんでした：Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
  ]
 }

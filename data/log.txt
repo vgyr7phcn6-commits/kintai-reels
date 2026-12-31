@@ -476,3 +476,12 @@
 2026-12-30 10:52  tiktok：予約 10 本・まだ使っていない動画 9 本
 2026-12-30 10:52  youtube：予約 8 本・まだ使っていない動画 10 本
 2026-12-30 10:52  youtube：r068 を予約できませんでした：Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+2026-12-31 10:42  instagram：予約 10 本・まだ使っていない動画 8 本
+                    + r069 01/09 15:00 月いくらだと思う？バイトの返事は全部ズレてる - キンタイ救急隊（伸びる時間）
+2026-12-31 10:42  tiktok：予約 10 本・まだ使っていない動画 7 本
+                    + r069 01/09 09:00 月いくらだと思う？バイトの返事は全部ズレてる - キンタイ救急隊（伸びる時間）
+                    + r070 01/10 21:00 シフト希望の、紙を集める音。（ASMR） - キンタイ救急隊（試し）
+2026-12-31 10:42  youtube：予約 7 本・まだ使っていない動画 10 本
+2026-12-31 10:42  置き場から消した：r056（3つとも投稿ずみ）
+2026-12-31 10:42  youtube：r060（有給って、あと何日？グループチャットの返事がズレすぎ - キンタイ救急隊）の投稿に失敗しました：This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.
+2026-12-31 10:42  youtube：r068 を予約できませんでした：Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
