@@ -485,3 +485,10 @@
 2026-12-31 10:42  置き場から消した：r056（3つとも投稿ずみ）
 2026-12-31 10:42  youtube：r060（有給って、あと何日？グループチャットの返事がズレすぎ - キンタイ救急隊）の投稿に失敗しました：This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.
 2026-12-31 10:42  youtube：r068 を予約できませんでした：Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+2027-01-01 10:54  instagram：予約 10 本・まだ使っていない動画 9 本
+                    + r070 01/10 15:00 シフト希望の、紙を集める音。（ASMR） - キンタイ救急隊（試し）
+2027-01-01 10:54  tiktok：予約 10 本・まだ使っていない動画 9 本
+2027-01-01 10:54  youtube：予約 6 本・まだ使っていない動画 12 本
+2027-01-01 10:54  置き場から消した：r057（3つとも投稿ずみ）
+2027-01-01 10:54  youtube：r061（最新のシフト表、どれ？（平成のパソコン） - キンタイ救急隊）の投稿に失敗しました：This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.
+2027-01-01 10:54  youtube：r068 を予約できませんでした：Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.

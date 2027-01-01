@@ -1963,10 +1963,10 @@
   "slot": "15:00",
   "why": "伸びる時間",
   "dueAt": "2026-12-31T06:00:00.000Z",
-  "status": "scheduled",
+  "status": "sent",
   "created": "2026-12-22T02:40:22.000Z",
-  "sentAt": null,
-  "link": null
+  "sentAt": "2026-12-31T06:04:36.786Z",
+  "link": "https://www.instagram.com/reel/Dhmii-Fun27/"
  },
  "6b29e31957f52dcb11f2883d": {
   "item": "r060",
@@ -1985,7 +1985,7 @@
   "slot": "15:00",
   "why": "試し",
   "dueAt": "2026-12-31T06:00:00.000Z",
-  "status": "scheduled",
+  "status": "error",
   "created": "2026-12-22T02:40:22.000Z",
   "sentAt": null,
   "link": null
@@ -2239,7 +2239,9 @@
   "why": "伸びる時間",
   "dueAt": "2027-01-09T06:00:00.000Z",
   "status": "scheduled",
-  "created": "2026-12-31T01:42:29.000Z"
+  "created": "2026-12-31T01:42:29.000Z",
+  "sentAt": null,
+  "link": null
  },
  "6b35b3081ce30ac4b739f156": {
   "item": "r069",
@@ -2248,7 +2250,9 @@
   "why": "伸びる時間",
   "dueAt": "2027-01-09T00:00:00.000Z",
   "status": "scheduled",
-  "created": "2026-12-31T01:42:29.000Z"
+  "created": "2026-12-31T01:42:29.000Z",
+  "sentAt": null,
+  "link": null
  },
  "6b35b309bb0f54f22d9d5b83": {
   "item": "r070",
@@ -2257,6 +2261,17 @@
   "why": "試し",
   "dueAt": "2027-01-10T12:00:00.000Z",
   "status": "scheduled",
-  "created": "2026-12-31T01:42:29.000Z"
+  "created": "2026-12-31T01:42:29.000Z",
+  "sentAt": null,
+  "link": null
+ },
+ "6b37075785d68a419cf6cbca": {
+  "item": "r070",
+  "channel": "instagram",
+  "slot": "15:00",
+  "why": "試し",
+  "dueAt": "2027-01-10T06:00:00.000Z",
+  "status": "scheduled",
+  "created": "2027-01-01T01:54:29.000Z"
  }
 }
