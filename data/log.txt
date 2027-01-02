@@ -492,3 +492,13 @@
 2027-01-01 10:54  置き場から消した：r057（3つとも投稿ずみ）
 2027-01-01 10:54  youtube：r061（最新のシフト表、どれ？（平成のパソコン） - キンタイ救急隊）の投稿に失敗しました：This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.
 2027-01-01 10:54  youtube：r068 を予約できませんでした：Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.
+2027-01-02 10:58  instagram：予約 10 本・まだ使っていない動画 7 本
+                    + r071 01/11 18:00 月末の一日（密着ドキュメンタリー） - キンタイ救急隊（試し）
+                    + r072 01/12 15:00 昨日の退勤、押し忘れた人〜？返事は全部ズレてる - キンタイ救急隊（伸びる時間）
+2027-01-02 10:58  tiktok：予約 10 本・まだ使っていない動画 7 本
+                    + r071 01/11 23:00 月末の一日（密着ドキュメンタリー） - キンタイ救急隊（試し）
+                    + r072 01/12 18:00 昨日の退勤、押し忘れた人〜？返事は全部ズレてる - キンタイ救急隊（伸びる時間）
+2027-01-02 10:58  youtube：予約 5 本・まだ使っていない動画 12 本
+2027-01-02 10:58  置き場から消した：r058（3つとも投稿ずみ）
+2027-01-02 10:58  youtube：r062（店長の机の、4つの音。（ASMR） - キンタイ救急隊）の投稿に失敗しました：This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.
+2027-01-02 10:58  youtube：r068 を予約できませんでした：Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.

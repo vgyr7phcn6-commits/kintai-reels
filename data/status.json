@@ -1,30 +1,34 @@
 {
- "updated": "2027-01-01T01:54:29.000Z",
+ "updated": "2027-01-02T01:58:46.000Z",
  "paused": false,
  "channels": {
   "instagram": {
    "scheduled": 10,
-   "remaining": 9,
-   "last_due": "2027-01-10T06:00:00.000Z",
+   "remaining": 7,
+   "last_due": "2027-01-12T06:00:00.000Z",
    "added": [
-    "r070 01/10 15:00 シフト希望の、紙を集める音。（ASMR） - キンタイ救急隊（試し）"
+    "r071 01/11 18:00 月末の一日（密着ドキュメンタリー） - キンタイ救急隊（試し）",
+    "r072 01/12 15:00 昨日の退勤、押し忘れた人〜？返事は全部ズレてる - キンタイ救急隊（伸びる時間）"
    ]
   },
   "tiktok": {
    "scheduled": 10,
-   "remaining": 9,
-   "last_due": "2027-01-10T12:00:00.000Z",
-   "added": []
+   "remaining": 7,
+   "last_due": "2027-01-12T09:00:00.000Z",
+   "added": [
+    "r071 01/11 23:00 月末の一日（密着ドキュメンタリー） - キンタイ救急隊（試し）",
+    "r072 01/12 18:00 昨日の退勤、押し忘れた人〜？返事は全部ズレてる - キンタイ救急隊（伸びる時間）"
+   ]
   },
   "youtube": {
-   "scheduled": 6,
+   "scheduled": 5,
    "remaining": 12,
    "last_due": "2027-01-06T06:00:00.000Z",
    "added": []
   }
  },
  "alerts": [
-  "youtube：r061（最新のシフト表、どれ？（平成のパソコン） - キンタイ救急隊）の投稿に失敗しました：This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+  "youtube：r062（店長の机の、4つの音。（ASMR） - キンタイ救急隊）の投稿に失敗しました：This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
   "youtube：r068 を予約できませんでした：Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
  ]
 }
